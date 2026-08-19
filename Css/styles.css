@@ -1,0 +1,50 @@
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.titulo{
+    background-color: rgb(219, 11, 11);
+    padding: 20px;
+    text-align: center;
+}
+.parrafos{
+    text-align: center;
+}
+.subtitulo{
+    background-color: blue;
+    padding:30px;
+}
+.lista{
+     display: none;
+  list-style: none;
+  padding: 0;
+}
+.menu span{
+    font-size: 30px;
+  color: darkblue;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px gray;
+}
+.menu:hover .lista{
+     display: flex;
+  gap: 10px;
+}
+.lista li {
+  border: 2px solid black;
+  padding: 10px 20px;
+  background-color: lightgray;
+}
+body {margin: 0;
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(255, 255, 255, 0.25),
+      rgba(255, 255, 255, 0.25)
+    ),
+    url("../img/LOGO.png"),
+    black;
+
+  background-size: 50%;
+  background-position:center;
+  background-repeat: repeat;
+}
